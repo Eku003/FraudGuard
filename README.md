@@ -387,3 +387,26 @@ GitHub: https://github.com/Eku003
 
 If you find this project useful, consider giving the repository a ⭐.
 
+
+## Application Screenshots
+
+### Overview Dashboard
+![FraudGuard Dashboard](screenshots/dashboard.png)
+
+### Individual Transaction Prediction
+![Individual Prediction](screenshots/individual_prediction.png)
+
+### SHAP Explainability
+![SHAP Explanation](screenshots/shap_explanation.png)
+
+### Batch Prediction
+![Batch Predictions](screenshots/batch_predictions.png)
+
+### Batch Evaluation
+![Batch Evaluation](screenshots/batch_evaluation.png)
+
+### Model Performance
+![Model Performance](screenshots/model_performance.png)
+
+### Threshold and Business Cost Analysis
+![Threshold Analysis](screenshots/threshold_analysis.png)
