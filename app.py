@@ -72,3 +72,6 @@ def predict(transaction: Transaction):
         "threshold": threshold,
         "prediction": "FRAUD" if prediction == 1 else "LEGITIMATE"
     }
+print("REGISTERED FASTAPI ROUTES:")
+for route in app.routes:
+    print(route.path, route.methods)
